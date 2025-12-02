@@ -18,7 +18,8 @@ pip install -e .
 默认依赖请见 `pyproject.toml`，包含 `torch`, `torchvision`, `nltk`, `tqdm`, `Pillow` 等。
 
 ### 2. 数据放置
-
+数据集链接：images.zip
+链接: https://pan.baidu.com/s/1AXu0IeUnpQayqmJhOpisDg 提取码: vkd7 
 ```
 E:/111/
   captions.json
